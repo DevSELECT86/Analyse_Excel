@@ -1,5 +1,8 @@
 # Analyse Excel (.xlsx)
 
+![Capture d'écran de l'application](<Capture d'écran 2026-12-01 081152.png>)
+
+
 Script PowerShell (accompagné de son lanceur `.bat`) permettant de nettoyer automatiquement des classeurs Excel en ne conservant que leur première feuille, puis d'analyser leur contenu textuel par rapport à un répertoire de fichiers indexés.
 
 ## Fonctionnalités
